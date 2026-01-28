@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AD’s Travels | Premium Car Rentals Northeast India</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,300;0,400;0,500;0,700;0,800;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.jpg" alt="AD's Travels" class="nav-logo-img">
+                <span class="logo-text">AD's Travels</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#fleet">Our Fleet</a></li>
+                <li><a href="#tours">Expeditions</a></li>
+                <li><a href="#how-it-works">Experience</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-bg-overlay"></div>
+        <img src="hero.jpg" alt="Thar in Cherry Blossoms" class="hero-bg-img parallax-bg">
+        
+        <div class="container hero-container-unique">
+            <div class="hero-text-side">
+                <div class="hero-badge reveal">
+                    <span class="line"></span> Est. 2025
+                </div>
+                <h1 class="reveal delay-100">
+                    Beyond <br>
+                    <span class="text-gold italic-style">Boundaries.</span>
+                </h1>
+            </div>
+
+            <div class="hero-action-side reveal delay-200">
+                <div class="glass-panel">
+                    <h3>Start Your Journey</h3>
+                    <p>Premium self-drive & chauffeur services tailored for the Northeast.</p>
+                    
+                    <div class="hero-btns-stack">
+                        <a href="#fleet" class="btn btn-primary btn-full">
+                            <span>Book Vehicle</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#tours" class="btn btn-glass btn-full">
+                            <span>View Expeditions</span>
+                        </a>
+                    </div>
+                    
+                    <div class="panel-footer">
+                        <span><i class="fa-solid fa-star text-gold"></i> 4.9/5 Rating</span>
+                        <span><i class="fa-solid fa-check-circle text-gold"></i> 24/7 Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="features section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Why Choose Us</span>
+                <h2>The AD's Travels Standard</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card stagger">
+                    <div class="icon-box"><i class="fa-solid fa-gem"></i></div>
+                    <h3>Pristine Fleet</h3>
+                    <p>Maintained to showroom standards. Every vehicle is sanitized and detailed before your journey.</p>
+                </div>
+                <div class="feature-card stagger">
+                    <div class="icon-box"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                    <h3>Flexible Luxury</h3>
+                    <p>Rent by the day, week, or month. Experience the freedom of self-drive or the comfort of a chauffeur.</p>
+                </div>
+                <div class="feature-card stagger">
+                    <div class="icon-box"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3>Local Expertise</h3>
+                    <p>We curate routes, not just rent cars. Unlock hidden gems in Meghalaya and Arunachal.</p>
+                </div>
+                <div class="feature-card stagger">
+                    <div class="icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Transparent Trust</h3>
+                    <p>Zero hidden charges. Comprehensive insurance. 24/7 Roadside Assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="fleet" class="fleet section-padding bg-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">The Collection</span>
+                <h2>Select Your Companion</h2>
+                <p>From rugged 4x4s to luxury sedans</p>
+            </div>
+
+            <div class="fleet-filters reveal">
+                <button class="filter-btn active" data-filter="all">All Vehicles</button>
+                <button class="filter-btn" data-filter="5-seater">Executive</button>
+                <button class="filter-btn" data-filter="7-seater">Family</button>
+                <button class="filter-btn" data-filter="suv">4x4 / SUV</button>
+            </div>
+
+            <div class="car-grid" id="car-grid">
+                </div>
+        </div>
+    </section>
+
+    <section id="tours" class="tours section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Curated Journeys</span>
+                <h2>Signature Expeditions</h2>
+            </div>
+            <div class="tours-grid">
+                <div class="tour-card stagger">
+                    <div class="tour-img-box">
+                        <img src="meghalaya.jpg" alt="Meghalaya">
+                        <div class="tour-overlay">
+                            <span class="tour-badge">Best Seller</span>
+                        </div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Meghalaya Odyssey</h3>
+                        <p>Explore the abode of clouds, living root bridges, and crystal clear waters of Dawki.</p>
+                        <a href="https://wa.me/919876543210?text=I'm interested in the Meghalaya Odyssey trip" target="_blank" class="link-btn">Inquire Now <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="tour-card stagger">
+                    <div class="tour-img-box">
+                        <img src="kaziranga.jpg" alt="Kaziranga">
+                    </div>
+                    <div class="tour-content">
+                        <h3>Kaziranga Safari</h3>
+                        <p>Witness the majestic One-Horned Rhinos in the heart of Assam's wilderness.</p>
+                        <a href="https://wa.me/919876543210?text=I'm interested in the Kaziranga Safari" target="_blank" class="link-btn">Inquire Now <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="tour-card stagger">
+                    <div class="tour-img-box">
+                        <img src="tawang.jpg" alt="Tawang">
+                        <div class="tour-overlay">
+                            <span class="tour-badge">High Altitude</span>
+                        </div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Tawang Monastery Loop</h3>
+                        <p>Journey through Sela Pass to the spiritual heights of Arunachal Pradesh.</p>
+                        <a href="https://wa.me/919876543210?text=I'm interested in the Tawang Monastery Loop" target="_blank" class="link-btn">Inquire Now <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="steps section-padding bg-dark">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag text-gold">Seamless Process</span>
+                <h2 class="text-white">How It Works</h2>
+            </div>
+            <div class="steps-wrapper">
+                <div class="step-item stagger">
+                    <div class="step-icon"><i class="fa-solid fa-car-rear"></i></div>
+                    <h4>1. Choose</h4>
+                    <p>Select from our premium fleet of SUVs and Sedans.</p>
+                </div>
+                <div class="step-item stagger">
+                    <div class="step-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                    <h4>2. Book</h4>
+                    <p>Select dates and confirm instantly via WhatsApp.</p>
+                </div>
+                <div class="step-item stagger">
+                    <div class="step-icon"><i class="fa-solid fa-key"></i></div>
+                    <h4>3. Drive</h4>
+                    <p>Pick up your keys and conquer the roads.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-bg-overlay"></div>
+        <div class="container footer-content">
+            <div class="footer-col reveal">
+                <div class="footer-brand">
+                    <img src="logo.jpg" alt="AD's Travels" class="footer-logo">
+                    <h3>AD's Travels</h3>
+                </div>
+                <p>Your trusted partner for self-drive and chauffeur car rentals across Northeast India. Experience the journey, refined.</p>
+            </div>
+            <div class="footer-col reveal delay-100">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#fleet">Premium Fleet</a></li>
+                    <li><a href="#tours">Tour Packages</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col reveal delay-200">
+                <h3>Contact Concierge</h3>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone text-gold"></i>
+                    <div>
+                        <span>Call Us</span>
+                        <p>+91 98765 43210</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope text-gold"></i>
+                    <div>
+                        <span>Email Us</span>
+                        <p>book@adstravels.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot text-gold"></i>
+                    <div>
+                        <span>Visit Us</span>
+                        <p>Guwahati, Assam</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 AD’s Travels. Designed for Exploration.</p>
+        </div>
+    </footer>
+
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h3>Complete Reservation</h3>
+                <p id="modal-car-name" class="modal-subtitle">Selected Car</p>
+            </div>
+            <div class="modal-body">
+                <div class="car-summary">
+                    <img id="modal-car-img" src="" alt="Car">
+                    <div class="car-summary-text">
+                        <span class="label">Daily Rate</span>
+                        <div class="price-tag">₹<span id="modal-price">0</span></div>
+                    </div>
+                </div>
+                
+                <form id="booking-form">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label>Pickup Date</label>
+                            <input type="date" id="pickup-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Pickup Time</label>
+                            <input type="time" id="pickup-time" value="09:00" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label>Drop-off Date</label>
+                            <input type="date" id="drop-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Drop-off Time</label>
+                            <input type="time" id="drop-time" value="09:00" required>
+                        </div>
+                    </div>
+
+                    <div class="price-calculation">
+                        <div class="calc-row">
+                            <span>Duration</span>
+                            <span id="total-days">1 Day</span>
+                        </div>
+                        <div class="calc-row total">
+                            <span>Total Estimate</span>
+                            <span id="grand-total">₹0</span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fa-brands fa-whatsapp"></i> Book via WhatsApp
+                    </button>
+                    <p class="modal-note">*You will be redirected to WhatsApp to confirm details.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
